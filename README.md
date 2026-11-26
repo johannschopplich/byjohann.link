@@ -1,6 +1,6 @@
 # byjohann.link
 
-My link page. The content lives in the Kirby site behind [johannschopplich.com](https://github.com/johannschopplich/johannschopplich.com) and is edited there.
+My link page. The content lives in the Kirby site behind [johann.schopplich.com](https://github.com/johannschopplich/johann.schopplich.com) and is edited there.
 
 ## How It's Built
 
