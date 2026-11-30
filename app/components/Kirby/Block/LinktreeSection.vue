@@ -34,8 +34,7 @@ const linksWithIcons = props.block.content.links.map((item) => {
   return {
     ...item,
     ...(hostname && { icon: ICONS[hostname] }),
-    ...(extension &&
-      EXTENSION_ICONS[extension] && { icon: EXTENSION_ICONS[extension] }),
+    ...(extension && EXTENSION_ICONS[extension] && { icon: EXTENSION_ICONS[extension] }),
   }
 })
 </script>
@@ -55,9 +54,7 @@ const linksWithIcons = props.block.content.links.map((item) => {
           aria-hidden="true"
           class="flex items-center inset-y-0 left-3 justify-center absolute isolate"
         >
-          <span
-            class="rounded-full bg-$un-color-background size-[1.75em] absolute"
-          />
+          <span class="rounded-full bg-$un-color-background size-[1.75em] absolute" />
           <span class="size-[1.75em] z-1" :class="[item.icon]" />
         </span>
         <span>{{ item.title }}</span>

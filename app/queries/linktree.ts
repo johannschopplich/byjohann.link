@@ -1,8 +1,4 @@
-import type {
-  KirbyBlock,
-  KirbyQueryResponse,
-  KirbyQuerySchema,
-} from 'kirby-types'
+import type { KirbyBlock, KirbyQueryResponse, KirbyQuerySchema } from 'kirby-types'
 
 export interface KirbyLinktreeData {
   id: string

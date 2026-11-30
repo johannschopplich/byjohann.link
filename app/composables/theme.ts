@@ -7,10 +7,7 @@ export function useTheme() {
   }
 }
 
-function generateColorVars(
-  colors: Record<string, unknown>,
-  prefix = '--un-color',
-): string {
+function generateColorVars(colors: Record<string, unknown>, prefix = '--un-color'): string {
   const declarations: string[] = []
 
   for (const [key, value] of Object.entries(colors)) {

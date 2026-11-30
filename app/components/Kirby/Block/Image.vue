@@ -28,9 +28,7 @@ const props = defineProps<{
 const figure = ref<HTMLElement | undefined>()
 const { width } = useElementSize(figure)
 
-const image = computed<Partial<ResolvedKirbyImage>>(
-  () => props.block.content.image?.[0] ?? {},
-)
+const image = computed<Partial<ResolvedKirbyImage>>(() => props.block.content.image?.[0] ?? {})
 </script>
 
 <template>

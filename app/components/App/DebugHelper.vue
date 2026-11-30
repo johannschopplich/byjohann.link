@@ -12,8 +12,6 @@ defineProps<{
     <summary class="cursor-pointer">
       {{ data ? 'Page data' : 'Error fetching page data' }}
     </summary>
-    <pre class="text-[0.875em] whitespace-pre-wrap">{{
-      JSON.stringify(data, undefined, 2)
-    }}</pre>
+    <pre class="text-[0.875em] whitespace-pre-wrap">{{ JSON.stringify(data, undefined, 2) }}</pre>
   </details>
 </template>

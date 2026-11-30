@@ -6,13 +6,9 @@ const page = usePage<KirbyLinktreeData>()
 
 <template>
   <header class="flex flex-col items-center">
-    <div
-      class="halftone-bg h-22 w-full dark:[--un-halftone-color:var(--colors-stone-400)]"
-    >
+    <div class="halftone-bg h-22 w-full dark:[--un-halftone-color:var(--colors-stone-400)]">
       <DevOnly>
-        <AppColorModeButton
-          class="right-3 top-3 absolute lg:right-12 sm:right-10"
-        />
+        <AppColorModeButton class="right-3 top-3 absolute lg:right-12 sm:right-10" />
       </DevOnly>
     </div>
 
