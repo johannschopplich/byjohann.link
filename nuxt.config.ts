@@ -1,6 +1,6 @@
 import process from 'node:process'
 import postcssNesting from 'postcss-nesting'
-import UnoCSSConfig from './uno.config'
+import UnoCSSConfig from './uno.config.ts'
 
 const isDev = process.env.NODE_ENV === 'development'
 
@@ -12,6 +12,10 @@ export default defineNuxtConfig({
   },
 
   compatibilityDate: '2026-11-01',
+
+  future: {
+    compatibilityVersion: 5,
+  },
 
   runtimeConfig: {
     public: {
