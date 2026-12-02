@@ -7,8 +7,7 @@ const { data, error } = await useKql(linktreeQuery, {
 })
 
 if (!data.value?.result) {
-  const event = useRequestEvent()
-  if (event) setResponseStatus(event, 404)
+  throw createError({ status: 404, statusText: 'Page Not Found' })
 }
 
 const page = data.value?.result
