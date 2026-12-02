@@ -96,4 +96,9 @@ export default defineNuxtConfig({
       },
     },
   },
+
+  experimental: {
+    early404: false,
+    staticRoutes: true,
+  },
 })
