@@ -27,9 +27,9 @@ const blockComponents: Record<string, Component> = {
 </script>
 
 <template>
-  <div class="prose text-center" style="--un-prose-space-y: 0.5rem">
+  <AppRoutedContent class="prose text-center" style="--un-prose-space-y: 0.5rem">
     <template v-for="(block, index) in blocks" :key="index">
       <component :is="blockComponents[block.type]" :block="block" />
     </template>
-  </div>
+  </AppRoutedContent>
 </template>

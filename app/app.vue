@@ -40,9 +40,6 @@ if (import.meta.server) {
     ],
   })
 }
-
-const main = useTemplateRef('main')
-useInternalLinks(main)
 </script>
 
 <template>
@@ -54,7 +51,7 @@ useInternalLinks(main)
     <AppHeader class="mb-8" />
   </PageDependency>
 
-  <main ref="main" id="main" class="max-w-content mb-16">
+  <main id="main" class="max-w-content mb-16">
     <NuxtPage />
   </main>
 </template>
