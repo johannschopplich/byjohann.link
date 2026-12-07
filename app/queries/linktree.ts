@@ -32,7 +32,7 @@ export const linktreeQuery: KirbyQuerySchema = {
       select: ['srcset', 'width', 'height', 'alt'],
     },
     thumbnail: {
-      query: 'page.thumbnail.or(site.thumbnail).toFile?.resize(1200)',
+      query: 'page.thumbnail.or(site.thumbnail).toFile?.thumb("thumbnail")',
       select: ['url'],
     },
   },
