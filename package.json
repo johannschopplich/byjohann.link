@@ -30,7 +30,7 @@
     "@unocss/preset-wind4": "^66.13.0",
     "@vueuse/nuxt": "^15.0.0",
     "eslint": "^10.14.0",
-    "kirby-types": "^1.8.2",
+    "kirby-types": "^2.1.0",
     "nuxt": "^4.7.1",
     "nuxt-kirby": "^5.0.0",
     "oxfmt": "^0.80.0",
