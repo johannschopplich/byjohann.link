@@ -4,7 +4,7 @@ import { defineConfig, presetIcons, presetWind4 } from 'unocss'
 export default defineConfig<Theme>({
   cli: {
     entry: {
-      patterns: ['**/*.vue'],
+      patterns: ['app/**/*.vue'],
       outFile: 'app/assets/uno.css',
     },
   },
