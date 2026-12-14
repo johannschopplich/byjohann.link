@@ -1,0 +1,24 @@
+{
+  "$schema": "https://www.unpkg.com/wrangler/config-schema.json",
+  "name": "byjohann-link",
+  "main": "./.output/server/index.mjs",
+  "compatibility_date": "2026-11-01",
+  "compatibility_flags": ["nodejs_compat", "no_nodejs_compat_v2"],
+  "routes": [
+    {
+      "pattern": "byjohann.link",
+      "custom_domain": true,
+    },
+  ],
+  "assets": {
+    "directory": "./.output/public",
+    "binding": "ASSETS",
+    "not_found_handling": "none",
+  },
+  "kv_namespaces": [
+    {
+      "binding": "KV_BINDING",
+      "id": "f52afe050756444b8c2ac005f10afcb9",
+    },
+  ],
+}
