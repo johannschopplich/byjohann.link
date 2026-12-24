@@ -16,14 +16,7 @@
   }
 
   & :where(.prose + .linktree-section):not(:where(.not-prose, .not-prose *)),
-  &
-    :where(
-      .linktree-section + h2,
-      .linktree-section + h3,
-      .linktree-section + h4,
-      .linktree-section + h5,
-      .linktree-section + h6
-    ):not(:where(.not-prose, .not-prose *)) {
+  & :where(.linktree-section + :is(h2, h3, h4, h5, h6)):not(:where(.not-prose, .not-prose *)) {
     margin-top: calc(4 * var(--un-prose-space-y));
   }
 }
