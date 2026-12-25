@@ -19,8 +19,8 @@ await renderPageDependencies()
 
 <template>
   <div>
-    <LazyKirbyLayouts v-if="page?.layouts?.length" :layouts="page.layouts" />
-    <LazyKirbyBlocks v-else-if="page?.blocks" :blocks="page.blocks" />
+    <KirbyLayouts v-if="page?.layouts?.length" :layouts="page.layouts" />
+    <KirbyBlocks v-else-if="page?.blocks" :blocks="page.blocks" />
 
     <DevOnly>
       <AppDebugHelper :data="page" :error="error" />

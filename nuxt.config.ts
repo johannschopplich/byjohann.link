@@ -27,23 +27,8 @@ export default defineNuxtConfig({
   features: {
     // Force inlining _all_ CSS.
     inlineStyles: true,
-  },
-
-  hooks: {
-    'build:manifest': (manifest) => {
-      for (const item of Object.values(manifest)) {
-        // Disable prefetch links for dynamic imports.
-        item.dynamicImports = []
-
-        // Disable prefetch links for all items.
-        item.prefetch = false
-
-        // Remove render-blocking CSS.
-        if (item.resourceType === 'script') {
-          item.css = []
-        }
-      }
-    },
+    // Nothing rendered in production needs Vue in the browser.
+    noScripts: 'production',
   },
 
   vite: {

@@ -2,13 +2,13 @@
 import type { KirbyBlock } from 'kirby-types'
 import type { Component } from 'vue'
 import {
-  LazyKirbyBlockHeading,
-  LazyKirbyBlockImage,
-  LazyKirbyBlockLine,
-  LazyKirbyBlockLinktreeSection,
-  LazyKirbyBlockList,
-  LazyKirbyBlockQuote,
-  LazyKirbyBlockText,
+  KirbyBlockHeading,
+  KirbyBlockImage,
+  KirbyBlockLine,
+  KirbyBlockLinktreeSection,
+  KirbyBlockList,
+  KirbyBlockQuote,
+  KirbyBlockText,
 } from '#components'
 
 defineProps<{
@@ -16,20 +16,20 @@ defineProps<{
 }>()
 
 const blockComponents: Record<string, Component> = {
-  heading: LazyKirbyBlockHeading,
-  image: LazyKirbyBlockImage,
-  line: LazyKirbyBlockLine,
-  list: LazyKirbyBlockList,
-  quote: LazyKirbyBlockQuote,
-  text: LazyKirbyBlockText,
-  'linktree-section': LazyKirbyBlockLinktreeSection,
+  heading: KirbyBlockHeading,
+  image: KirbyBlockImage,
+  line: KirbyBlockLine,
+  list: KirbyBlockList,
+  quote: KirbyBlockQuote,
+  text: KirbyBlockText,
+  'linktree-section': KirbyBlockLinktreeSection,
 }
 </script>
 
 <template>
-  <AppRoutedContent class="prose text-center" style="--un-prose-space-y: 0.5rem">
+  <div class="prose text-center" style="--un-prose-space-y: 0.5rem">
     <template v-for="(block, index) in blocks" :key="index">
       <component :is="blockComponents[block.type]" :block="block" />
     </template>
-  </AppRoutedContent>
+  </div>
 </template>
