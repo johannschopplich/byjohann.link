@@ -28,7 +28,6 @@
     "@unocss/eslint-config": "^66.14.0",
     "@unocss/nuxt": "^66.14.0",
     "@unocss/preset-wind4": "^66.14.0",
-    "@vueuse/nuxt": "^15.1.0",
     "eslint": "^10.17.0",
     "kirby-types": "^2.1.1",
     "nuxt": "^4.7.1",

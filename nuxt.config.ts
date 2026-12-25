@@ -5,7 +5,7 @@ import UnoCSSConfig from './uno.config.ts'
 const isDev = process.env.NODE_ENV === 'development'
 
 export default defineNuxtConfig({
-  modules: ['@unocss/nuxt', '@vueuse/nuxt', 'nuxt-kirby', '@nuxtjs/color-mode'],
+  modules: ['@unocss/nuxt', 'nuxt-kirby', '@nuxtjs/color-mode'],
 
   colorMode: {
     classSuffix: '',

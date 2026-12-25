@@ -25,20 +25,18 @@ const props = defineProps<{
   >
 }>()
 
-const figure = ref<HTMLElement | undefined>()
-const { width } = useElementSize(figure)
-
 const image = computed<Partial<ResolvedKirbyImage>>(() => props.block.content.image?.[0] ?? {})
 </script>
 
 <template>
-  <figure ref="figure">
+  <figure>
     <img
       :src="block.content.location === 'web' ? block.content.src : undefined"
       :srcset="image.srcset"
       :width="image.width"
       :height="image.height"
-      :sizes="`${width}px`"
+      :sizes="image.srcset ? 'auto, min(100vw - 4rem, 640px)' : undefined"
+      loading="lazy"
       :alt="block.content.alt || image.alt || ''"
     />
 
