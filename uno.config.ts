@@ -54,5 +54,13 @@ export default defineConfig<Theme>({
   shortcuts: {
     'max-w-content': 'mx-auto w-[min(100%-4rem,640px)]',
   },
-  presets: [presetWind4(), presetIcons()],
+  presets: [
+    presetWind4(),
+    presetIcons({
+      extraProperties: {
+        // Forced colors would paint the icon's background in the page color.
+        'forced-color-adjust': 'preserve-parent-color',
+      },
+    }),
+  ],
 })
