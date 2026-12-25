@@ -21,12 +21,16 @@
   --un-color-background: var(--colors-stone-50);
   --un-color-text: var(--colors-stone-900);
   --un-color-muted: var(--colors-stone-500);
+
+  color-scheme: light;
 }
 
 html.dark {
   --un-color-background: var(--colors-stone-900);
   --un-color-text: white;
   --un-color-muted: var(--colors-stone-300);
+
+  color-scheme: dark;
 }
 
 html {
