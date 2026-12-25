@@ -11,17 +11,24 @@ if (import.meta.dev) {
 
 const { languageCode } = useLocalePreference()
 const { theme, generateColorVars } = useTheme()
-const colorMode = useColorMode()
-
-useSeoMeta({
-  themeColor: () => (colorMode.value === 'dark' ? '#1c1917' : 'white'),
-})
 
 if (import.meta.server) {
   useHead({
     htmlAttrs: {
       lang: languageCode.value === 'de' ? 'de' : 'en',
     },
+    meta: [
+      {
+        name: 'theme-color',
+        media: '(prefers-color-scheme: light)',
+        content: '#fafaf9',
+      },
+      {
+        name: 'theme-color',
+        media: '(prefers-color-scheme: dark)',
+        content: '#1c1917',
+      },
+    ],
     link: [
       {
         rel: 'icon',
