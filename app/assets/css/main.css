@@ -18,7 +18,7 @@
   --un-decoration-thickness: max(1px, 0.1em);
   --un-decoration-offset: max(2px, 0.15em);
 
-  --un-color-background: var(--colors-stone-50);
+  --un-color-background: #fefcf8;
   --un-color-text: var(--colors-stone-900);
   --un-color-muted: var(--colors-stone-500);
 

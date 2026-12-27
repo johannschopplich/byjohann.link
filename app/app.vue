@@ -21,7 +21,7 @@ if (import.meta.server) {
       {
         name: 'theme-color',
         media: '(prefers-color-scheme: light)',
-        content: '#fafaf9',
+        content: '#fefcf8',
       },
       {
         name: 'theme-color',
