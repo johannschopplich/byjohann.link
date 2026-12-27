@@ -20,7 +20,6 @@
   "devDependencies": {
     "@antfu/eslint-config": "^10.0.0",
     "@iconify-json/carbon": "^1.2.30",
-    "@iconify-json/simple-icons": "^1.2.107",
     "@nuxtjs/color-mode": "^4.2.0",
     "@sindresorhus/slugify": "^4.0.1",
     "@types/node": "^26.6.12",
