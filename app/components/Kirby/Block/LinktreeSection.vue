@@ -54,7 +54,7 @@ const linksWithIcons = props.block.content.links.map((item) => {
         <span
           v-if="item.icon"
           aria-hidden="true"
-          class="grid w-6.5 [filter:drop-shadow(2px_0_var(--un-color-background))_drop-shadow(-2px_0_var(--un-color-background))_drop-shadow(0_2px_var(--un-color-background))_drop-shadow(0_-2px_var(--un-color-background))] inset-y-0 left-3.25 place-items-center absolute"
+          class="grid w-6.5 [filter:drop-shadow(2px_0_var(--un-color-background))_drop-shadow(-2px_0_var(--un-color-background))_drop-shadow(0_2px_var(--un-color-background))_drop-shadow(0_-2px_var(--un-color-background))] inset-y-0 left-3.25 place-content-center absolute"
           v-html="item.icon"
         />
         <span>{{ item.title }}</span>
