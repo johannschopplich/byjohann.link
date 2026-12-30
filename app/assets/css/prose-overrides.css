@@ -1,5 +1,5 @@
 .prose {
-  --un-decoration-color: var(--un-color-primary-400);
+  --un-decoration-color: currentColor;
 
   /* The icon stands in the sentence like a word: the space after it is as wide as the one before the link. */
   & a[href^='https://www.finanzfluss.de'] {
