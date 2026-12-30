@@ -47,6 +47,10 @@ a:not([class]),
   text-underline-offset: var(--un-decoration-offset);
 
   &:hover {
+    text-decoration-color: var(--un-color-primary-500);
+  }
+
+  html.dark &:hover {
     text-decoration-color: var(--un-color-primary-400);
   }
 }
