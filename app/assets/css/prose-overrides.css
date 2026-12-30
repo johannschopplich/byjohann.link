@@ -1,14 +1,13 @@
 .prose {
   --un-decoration-color: currentColor;
 
-  /* The icon stands in the sentence like a word: the space after it is as wide as the one before the link. */
-  & a[href^='https://www.finanzfluss.de'] {
+  & :where(a[href^='https://www.finanzfluss.de']):not(:where(.not-prose, .not-prose *)) {
     white-space: nowrap;
 
     &::before {
       content: url('../icons/finanzfluss.svg') '\a0' / '';
       display: inline-block;
-      line-height: 1;
+      line-height: 0;
       vertical-align: calc((1cap - 20px) / 2);
     }
   }
