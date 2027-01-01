@@ -1,7 +1,7 @@
 /* `brand-icon.css` in `johann.schopplich.com` holds the same hippo scene. */
 a:is(:hover, :focus-visible) {
   @media (prefers-reduced-motion: no-preference) {
-    & :is(.hippo, .hippo-head, .hippo-eyes, .hippo-ear) {
+    & :is(.hippo, .hippo-head, .hippo-eyes, .hippo-ear-left, .hippo-ear-right, .hippo-snout) {
       animation: hippo-duck 12.4s step-end infinite;
     }
 
@@ -13,8 +13,21 @@ a:is(:hover, :focus-visible) {
       animation-name: hippo-blink;
     }
 
-    & .hippo-ear {
-      animation-name: hippo-ear;
+    /* The far ear gets narrow in a turn. */
+    & .hippo-ear-left {
+      transform-origin: 6px;
+      animation-name: hippo-ear-left;
+    }
+
+    & .hippo-ear-right {
+      transform-origin: 5px 3px;
+      animation-name: hippo-ear-right;
+    }
+
+    /* Two turned snouts wait beside the tile. */
+    & .hippo-snout {
+      transform-origin: 5.5px;
+      animation-name: hippo-snout;
     }
   }
 }
@@ -22,73 +35,122 @@ a:is(:hover, :focus-visible) {
 /* One pixel of the drawing is one unit of its `viewBox`. */
 @keyframes hippo-duck {
   0%,
-  67.5% {
+  67.42% {
     transform: none;
   }
 
-  39.52% {
+  39.44% {
     transform: translateY(1px);
   }
 
-  40.48%,
-  49.84% {
+  40.4%,
+  49.76% {
     transform: translateY(4px);
   }
 
-  40.97% {
+  40.89% {
     transform: translateY(6px);
   }
 
-  67.02% {
+  66.94% {
     transform: translateY(2px);
   }
 }
 
 @keyframes hippo-look {
   0%,
-  53.87% {
-    transform: translateX(-1px);
+  6.37%,
+  12.58% {
+    transform: translateY(1px);
   }
 
-  4.84%,
-  10.4%,
-  57.9%,
-  62.58% {
+  0.56%,
+  6.85%,
+  13.15%,
+  57.82%,
+  62.5% {
     transform: none;
   }
 
-  5.56%,
-  58.55% {
+  53.79% {
+    transform: translateX(-1px);
+  }
+
+  58.47% {
     transform: translateX(1px);
   }
 }
 
 @keyframes hippo-blink {
   0%,
-  13.23%,
-  15.16%,
-  65.56%,
-  80.73% {
-    opacity: 1;
+  5.97%,
+  12.58%,
+  14.19%,
+  64.6%,
+  79.76% {
+    opacity: 0;
   }
 
-  12.34%,
-  14.27%,
-  64.68%,
-  79.84% {
-    opacity: 0;
+  0.97%,
+  7.58%,
+  13.15%,
+  15.08%,
+  65.48%,
+  80.65% {
+    opacity: 1;
   }
 }
 
-@keyframes hippo-ear {
+@keyframes hippo-ear-left {
   0%,
-  33.71%,
-  35.48% {
-    opacity: 1;
+  5.97% {
+    transform: none;
   }
 
-  32.9%,
-  34.68% {
-    opacity: 0;
+  0.56% {
+    transform: scaleX(0.5);
+  }
+}
+
+@keyframes hippo-ear-right {
+  0%,
+  12.58%,
+  33.63%,
+  35.4% {
+    transform: none;
+  }
+
+  7.26% {
+    transform: scaleX(0.5);
+  }
+
+  32.82%,
+  34.6% {
+    transform: scaleY(0.5);
+  }
+}
+
+@keyframes hippo-snout {
+  0%,
+  5.97% {
+    transform: translateX(-12px);
+  }
+
+  0.56% {
+    transform: translateX(-24px);
+  }
+
+  6.37%,
+  13.15% {
+    transform: none;
+  }
+
+  6.85%,
+  12.58% {
+    transform: scaleX(-1) translateX(-12px);
+  }
+
+  7.26% {
+    transform: scaleX(-1) translateX(-24px);
   }
 }
