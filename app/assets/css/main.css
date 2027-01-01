@@ -21,6 +21,7 @@
   --un-color-background: #fefcf8;
   --un-color-text: var(--colors-stone-900);
   --un-color-muted: var(--colors-stone-500);
+  --un-color-border: var(--colors-stone-300);
 
   color-scheme: light;
 }
@@ -29,6 +30,7 @@ html.dark {
   --un-color-background: var(--colors-stone-900);
   --un-color-text: white;
   --un-color-muted: var(--colors-stone-300);
+  --un-color-border: var(--colors-stone-600);
 
   color-scheme: dark;
 }
@@ -47,11 +49,7 @@ a:not([class]),
   text-underline-offset: var(--un-decoration-offset);
 
   &:hover {
-    text-decoration-color: var(--un-color-primary-500);
-  }
-
-  html.dark &:hover {
-    text-decoration-color: var(--un-color-primary-400);
+    text-decoration-color: currentColor;
   }
 }
 

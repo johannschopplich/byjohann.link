@@ -1,5 +1,5 @@
 .prose {
-  --un-decoration-color: currentColor;
+  --un-decoration-color: var(--un-color-border);
 
   & :where(a:has(> svg)):not(:where(.not-prose, .not-prose *)) {
     white-space: nowrap;
