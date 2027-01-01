@@ -4,6 +4,7 @@ import '~/assets/uno.css'
 import '~/assets/css/main.css'
 import '~/assets/css/prose.css'
 import '~/assets/css/prose-overrides.css'
+import '~/assets/css/brand-icon.css'
 
 if (import.meta.dev) {
   useNuxtApp().hooks.hook('vue:error', console.error)

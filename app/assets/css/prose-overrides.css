@@ -1,15 +1,13 @@
 .prose {
   --un-decoration-color: currentColor;
 
-  & :where(a[href^='https://www.finanzfluss.de']):not(:where(.not-prose, .not-prose *)) {
+  & :where(a:has(> svg)):not(:where(.not-prose, .not-prose *)) {
     white-space: nowrap;
 
-    &::before {
-      content: url('../icons/finanzfluss.svg') / '';
+    & > svg {
       display: inline-block;
       /* With the word space before the link, the icon sits closer to its name than to the word before it. */
       margin-inline: 2px 3px;
-      line-height: 0;
       vertical-align: calc((1cap - 20px) / 2);
     }
   }
