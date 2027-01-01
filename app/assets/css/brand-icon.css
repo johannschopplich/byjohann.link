@@ -2,7 +2,7 @@
 a:is(:hover, :focus-visible) {
   @media (prefers-reduced-motion: no-preference) {
     & :is(.hippo, .hippo-head, .hippo-eyes, .hippo-ear-left, .hippo-ear-right, .hippo-snout) {
-      animation: hippo-duck 12.4s step-end infinite;
+      animation: hippo-duck 12s step-end infinite;
     }
 
     & .hippo-head {
@@ -32,51 +32,57 @@ a:is(:hover, :focus-visible) {
   }
 }
 
-/* One pixel of the drawing is one unit of its `viewBox`. */
+/*
+ * One pixel of the drawing is one unit of its `viewBox`.
+ *
+ * Every hold lasts whole beats of 60 ms: 1 passes between two poses, 2 is a
+ * twitch such as a blink, 4 a moment to settle, 8 a look, and 12 a long look.
+ * Rests are free.
+ */
 @keyframes hippo-duck {
   0%,
-  67.42% {
+  71% {
     transform: none;
   }
 
-  39.44% {
+  40.5% {
     transform: translateY(1px);
   }
 
-  40.4%,
-  49.76% {
+  41.5%,
+  51% {
     transform: translateY(4px);
   }
 
-  40.89% {
+  42% {
     transform: translateY(6px);
   }
 
-  66.94% {
+  70.5% {
     transform: translateY(2px);
   }
 }
 
 @keyframes hippo-look {
   0%,
-  5.4%,
-  12.58% {
+  5.5%,
+  13% {
     transform: translateY(1px);
   }
 
-  0.56%,
-  5.89%,
-  13.15%,
-  57.02%,
-  62.5% {
+  0.5%,
+  6%,
+  13.5%,
+  59%,
+  65.5% {
     transform: none;
   }
 
-  53.79% {
+  55% {
     transform: translateX(-1px);
   }
 
-  57.66% {
+  59.5% {
     transform: translateX(1px);
   }
 }
@@ -84,19 +90,19 @@ a:is(:hover, :focus-visible) {
 @keyframes hippo-blink {
   0%,
   5%,
-  12.58%,
-  14.19%,
-  64.6%,
-  79.76% {
+  13%,
+  14.5%,
+  67.5%,
+  83% {
     opacity: 0;
   }
 
-  0.97%,
-  6.61%,
-  13.15%,
-  15.08%,
-  65.48%,
-  80.65% {
+  1%,
+  7%,
+  13.5%,
+  15.5%,
+  68.5%,
+  84% {
     opacity: 1;
   }
 }
@@ -107,25 +113,25 @@ a:is(:hover, :focus-visible) {
     transform: none;
   }
 
-  0.56% {
+  0.5% {
     transform: scaleX(0.5);
   }
 }
 
 @keyframes hippo-ear-right {
   0%,
-  12.58%,
-  33.63%,
-  35.4% {
+  13%,
+  34.5%,
+  36.5% {
     transform: none;
   }
 
-  6.29% {
+  6.5% {
     transform: scaleX(0.5);
   }
 
-  32.82%,
-  34.6% {
+  33.5%,
+  35.5% {
     transform: scaleY(0.5);
   }
 }
@@ -136,21 +142,21 @@ a:is(:hover, :focus-visible) {
     transform: translateX(-12px);
   }
 
-  0.56% {
+  0.5% {
     transform: translateX(-24px);
   }
 
-  5.4%,
-  13.15% {
+  5.5%,
+  13.5% {
     transform: none;
   }
 
-  5.89%,
-  12.58% {
+  6%,
+  13% {
     transform: scaleX(-1) translateX(-12px);
   }
 
-  6.29% {
+  6.5% {
     transform: scaleX(-1) translateX(-24px);
   }
 }
