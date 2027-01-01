@@ -1,8 +1,8 @@
 /* `brand-icon.css` in `johann.schopplich.com` holds the same bear scene. */
 a:is(:hover, :focus-visible) {
   @media (prefers-reduced-motion: no-preference) {
-    & :is(.bear, .bear-head, .bear-eyes) {
-      animation: bear-duck 14.31s step-end infinite;
+    & :is(.bear, .bear-head, .bear-eyes, .bear-ear) {
+      animation: bear-duck 12.4s step-end infinite;
     }
 
     & .bear-head {
@@ -12,60 +12,83 @@ a:is(:hover, :focus-visible) {
     & .bear-eyes {
       animation-name: bear-blink;
     }
+
+    & .bear-ear {
+      animation-name: bear-ear;
+    }
   }
 }
 
 /* One pixel of the drawing is one unit of its `viewBox`. */
 @keyframes bear-duck {
   0%,
-  65.06% {
+  67.5% {
     transform: none;
   }
 
-  48.08%,
-  64.57% {
-    transform: translateY(2px);
+  39.52% {
+    transform: translateY(1px);
   }
 
-  48.5%,
-  53.81% {
+  40.48%,
+  49.84% {
     transform: translateY(4px);
   }
 
-  48.92% {
+  40.97% {
     transform: translateY(6px);
+  }
+
+  67.02% {
+    transform: translateY(2px);
   }
 }
 
 @keyframes bear-look {
   0%,
-  55.9% {
+  53.87% {
     transform: translateX(-1px);
   }
 
-  4.19%,
-  9.01%,
-  61.5% {
+  4.84%,
+  10.4%,
+  57.9%,
+  62.58% {
     transform: none;
   }
 
-  4.82%,
-  58.7% {
+  5.56%,
+  58.55% {
     transform: translateX(1px);
   }
 }
 
 @keyframes bear-blink {
   0%,
-  11.46%,
-  13.14%,
-  63.31% {
+  13.23%,
+  15.16%,
+  65.56%,
+  80.73% {
     opacity: 1;
   }
 
-  10.69%,
-  12.37%,
-  62.54% {
+  12.34%,
+  14.27%,
+  64.68%,
+  79.84% {
+    opacity: 0;
+  }
+}
+
+@keyframes bear-ear {
+  0%,
+  33.71%,
+  35.48% {
+    opacity: 1;
+  }
+
+  32.9%,
+  34.68% {
     opacity: 0;
   }
 }
