@@ -41,7 +41,7 @@ a:is(:hover, :focus-visible) {
  */
 @keyframes hippo-duck {
   0%,
-  71% {
+  75% {
     transform: none;
   }
 
@@ -58,7 +58,7 @@ a:is(:hover, :focus-visible) {
     transform: translateY(6px);
   }
 
-  70.5% {
+  74.5% {
     transform: translateY(2px);
   }
 }
@@ -93,7 +93,7 @@ a:is(:hover, :focus-visible) {
   13%,
   14.5%,
   67.5%,
-  83% {
+  86% {
     opacity: 0;
   }
 
@@ -102,7 +102,7 @@ a:is(:hover, :focus-visible) {
   13.5%,
   15.5%,
   68.5%,
-  84% {
+  87% {
     opacity: 1;
   }
 }
